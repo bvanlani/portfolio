@@ -27,7 +27,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className={`bg-background text-text-primary ${geistSans.variable} ${geistMono.variable} font-sans min-h-screen m-0 flex flex-col overflow-hidden`}>
+      <body className={`bg-background text-text-primary ${geistSans.variable} ${geistMono.variable} font-sans min-h-screen w-screen m-0 flex flex-col`}>
         {/* Layout UI */}
         {/* Place Children where you want to render a page or nested layout */}
         <a href="#main-content"
